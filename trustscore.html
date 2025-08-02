@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Aequorix Trust Score - Verify and monitor digital trust ratings in real-time" />
+        <meta name="keywords" content="trust score, blockchain verification, digital reputation, Aequorix" />
+        <title>Trust Score - Aequorix</title>
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="images/logo.png" />
+
+        <!-- Consent check script -->
+        <script src="/js/consent-check.js" defer></script>
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/app-custom-mobi.css" />
+        <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"
+        ></script>
+        <script type="text/javascript" src="js/jquery.slickmobi.js"></script>
+
+        <!-- AOS CDN (Animation on Scroll)-->
+        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+        <script type="text/javascript">
+            //Responsive video conversion & menu
+            var custom_jQuery = jQuery.noConflict();
+            custom_jQuery(document).ready(function ($) {
+                // When the window is resized
+                custom_jQuery(window)
+                    .resize(function () {
+                        // Resize all videos according to their own aspect ratio
+                        // Kick off one resize to fix all videos on page load
+                    })
+                    .resize();
+                custom_jQuery(".nav-menu").slicknav({
+                    allowParentLinks: "true",
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <!-- Top-Left Watermark -->
+        <div class="watermark-top-left">
+            <img src="images/logo-square-min.png" alt="Aequorix" />
+        </div>
+
+        <!-- Top-Right Watermark -->
+        <div class="watermark-top-right">
+            <img src="images/logo-square-min.png" alt="Aequorix" />
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-container">
+                <div class="loading-logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <div class="loading-text">AEQUORIX</div>
+                </div>
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <div class="loading-message">
+                    <span class="typing-text">Loading Trust Score System...</span>
+                </div>
+                <div class="loading-progress">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+            <div class="loading-grid"></div>
+        </div>
+
+        <!-- Header with Navigation -->
+        <header class="header">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <!-- AEQUORIX -->
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="trustscore.html" class="nav-link">Trust Score</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="watch.html" class="nav-link">Watch</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Trust Hero Section -->
+            <section class="trust-hero">
+                <h1 data-aos="zoom-in" data-aos-delay="300">Trust Score System</h1>
+                <p class="fade-in-up" data-aos="zoom-in" data-aos-delay="500">
+                    Real-time blockchain verification and trust <br />
+                    monitoring for digital accountability
+                </p>
+
+                <div class="trust-badge-container fade-in-delay-1">
+                    <div class="trust-display" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="interactive-image">
+                            <img
+                                src="images/aequorixaccessbadge.PNG"
+                                alt="Aequorix Trust Badge"
+                                class="trust-badge pulse-glow zoomable"
+                                onClick="alert('Trust Score: 98.7% - Verified Authentic')"
+                            />
+                        </div>
+                        <div class="badge-glow"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TrustScore Search Section -->
+            <section class="trustscore-search-section">
+                <div class="search-container">
+                    <h2 class="section-title">Verify Trust Score</h2>
+                    <p class="search-description" data-aos="zoom-in">Enter a tenant ID to retrieve real-time trust score verification</p>
+
+                    <div class="search-form">
+                        <div class="input-group" data-aos="zoom-in">
+                            <input type="text" id="tenantIdInput" class="search-input" placeholder="Enter Tenant ID (e.g., abc123)" maxlength="20" />
+                            <button id="searchButton" class="search-button">
+                                <span class="button-text">Verify</span>
+                                <span class="button-loader" style="display: none">
+                                    <div class="spinner"></div>
+                                </span>
+                            </button>
+                        </div>
+                        <div class="quick-test-buttons">
+                            <button class="quick-test-btn" data-tenant="abc123" data-aos="zoom-in" data-aos-delay="300">Test: High Score</button>
+                            <button class="quick-test-btn" data-tenant="def456" data-aos="zoom-in" data-aos-delay="400">Test: Medium Score</button>
+                            <button class="quick-test-btn" data-tenant="ghi789" data-aos="zoom-in" data-aos-delay="500">Test: Low Score</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TrustScore Results Section -->
+            <section class="trustscore-results-section" id="resultsSection" style="display: none">
+                <div class="results-container">
+                    <div class="trustscore-card">
+                        <div class="score-header">
+                            <div class="score-circle">
+                                <div class="score-value" id="scoreValue">--</div>
+                                <div class="score-label">Trust Score</div>
+                            </div>
+                            <div class="verification-status">
+                                <div class="status-badge" id="statusBadge">
+                                    <span id="statusText">--</span>
+                                </div>
+                                <div class="tenant-id">ID: <span id="displayTenantId">--</span></div>
+                            </div>
+                        </div>
+
+                        <div class="score-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Identity Verified:</span>
+                                <span class="detail-value" id="identityVerified">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Payment History:</span>
+                                <span class="detail-value" id="paymentHistory">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">References:</span>
+                                <span class="detail-value" id="references">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Complaints:</span>
+                                <span class="detail-value" id="complaints">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Last Updated:</span>
+                                <span class="detail-value" id="lastUpdated">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="history-card">
+                        <h3 class="history-title">Trust History</h3>
+                        <div class="history-timeline" id="historyTimeline">
+                            <!-- History items will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Error Section -->
+            <section class="error-section" id="errorSection" style="display: none">
+                <div class="error-container">
+                    <div class="error-icon">⚠️</div>
+                    <h3 class="error-title">Verification Failed</h3>
+                    <p class="error-message" id="errorMessage">Unable to retrieve trust score data.</p>
+                    <button class="retry-button" id="retryButton">Try Again</button>
+                </div>
+            </section>
+
+            <!-- Trust Statistics -->
+            <section class="trust-stats-section">
+                <div class="trust-stats">
+                    <div class="stat-card hover-lift counter-animation" data-target="87.5">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Average Trust Score</div>
+                        <div class="stat-description">
+                            <span class="score-indicator score-high pulse-subtle">NETWORK AVERAGE</span>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="stat-card hover-lift counter-animation" data-target="1247">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Verified Interactions</div>
+                        <div class="stat-description">Blockchain-confirmed transactions</div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="stat-card hover-lift counter-animation" data-target="99.2">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">System Reliability</div>
+                        <div class="stat-description">Based on network performance</div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="stat-card hover-lift counter-animation" data-target="156">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Active Tenants</div>
+                        <div class="stat-description">Verified network participants</div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trust Features -->
+            <section class="trust-features">
+                <h2 class="section-title" data-aos="fade-up">Trust Verification Features</h2>
+                <div class="trust-grid">
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon">📊</div>
+                        <h3>Real-time Monitoring</h3>
+                        <p>
+                            Continuous blockchain verification ensures your trust score reflects the most current state of your digital interactions
+                            and commitments.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-icon">🔐</div>
+                        <h3>Cryptographic Proof</h3>
+                        <p>
+                            Every trust score calculation is backed by immutable cryptographic evidence, providing undeniable proof of digital
+                            accountability.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="400">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Decentralized Validation</h3>
+                        <p>
+                            Trust scores are validated across multiple nodes in our decentralized network, eliminating single points of failure or
+                            manipulation.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="700">
+                        <div class="feature-icon">📈</div>
+                        <h3>Historical Analysis</h3>
+                        <p>Advanced algorithms analyze patterns in your digital behavior over time to provide accurate and fair trust assessments.</p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="800">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Privacy Protection</h3>
+                        <p>
+                            Your personal data remains private while trust metrics are publicly verifiable, balancing transparency with privacy
+                            rights.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="trust-card hover-lift fade-in-stagger" data-aos="fade-up" data-aos-delay="900">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Global Standards</h3>
+                        <p>Trust scores follow internationally recognized standards for digital reputation and accountability measurement.</p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo pulse-subtle">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    AEQUORIX
+                </div>
+                <p class="footer-text">The Operating System for Honour - Building trust in the digital age</p>
+                <p class="footer-copyright">© 2025 Aequorix. All rights reserved.</p>
+                <!-- Footer Watermark -->
+                <div class="watermark-footer">
+                    <img src="images/logo.png" alt="Aequorix" />
+                    <span class="watermark-text">AEQUORIX - The Operating System for Honour</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript -->
+        <script>
+            // Simple loading screen handler - ensures it disappears after 1 second or on page load
+            document.addEventListener("DOMContentLoaded", function () {
+                const loadingScreen = document.getElementById("loading-screen");
+                let isComplete = false;
+
+                function hideLoadingScreen() {
+                    if (isComplete || !loadingScreen) return;
+                    isComplete = true;
+
+                    loadingScreen.classList.add("fade-out");
+                    setTimeout(() => {
+                        loadingScreen.style.display = "none";
+                        document.body.style.overflow = "auto";
+                    }, 800);
+                }
+
+                // Hide after 1 second
+                setTimeout(hideLoadingScreen, 1000);
+
+                // Also hide when page is fully loaded
+                window.addEventListener("load", () => {
+                    setTimeout(hideLoadingScreen, 500);
+                });
+            });
+        </script>
+        <script src="js/main.js"></script>
+
+        <!-- AOS JS -->
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 800,
+                once: true,
+                mirror: false,
+            });
+        </script>
+    </body>
+</html>

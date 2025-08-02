@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Aequorix Watch - Real-time monitoring and surveillance of digital trust networks" />
+        <meta name="keywords" content="trust monitoring, digital surveillance, blockchain watch, Aequorix" />
+        <title>Watch - Aequorix</title>
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="images/logo.png" />
+
+        <!-- Consent check script -->
+        <script src="/js/consent-check.js" defer></script>
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/app-custom-mobi.css" />
+        <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"
+        ></script>
+        <script type="text/javascript" src="js/jquery.slickmobi.js"></script>
+
+        <!-- AOS CDN (Animation on Scroll)-->
+        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+        <script type="text/javascript">
+            //Responsive video conversion & menu
+            var custom_jQuery = jQuery.noConflict();
+            custom_jQuery(document).ready(function ($) {
+                // When the window is resized
+                custom_jQuery(window)
+                    .resize(function () {
+                        // Resize all videos according to their own aspect ratio
+                        // Kick off one resize to fix all videos on page load
+                    })
+                    .resize();
+                custom_jQuery(".nav-menu").slicknav({
+                    allowParentLinks: "true",
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <!-- Top-Left Watermark -->
+        <div class="watermark-top-left">
+            <img src="images/logo-square-min.png" alt="Aequorix" />
+        </div>
+
+        <!-- Top-Right Watermark -->
+        <div class="watermark-top-right">
+            <img src="images/logo-square-min.png" alt="Aequorix" />
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-container">
+                <div class="loading-logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <div class="loading-text">AEQUORIX</div>
+                </div>
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <div class="loading-message">
+                    <span class="typing-text">Initializing Trust Watch...</span>
+                </div>
+                <div class="loading-progress">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+            <div class="loading-grid"></div>
+        </div>
+
+        <!-- Header with Navigation -->
+        <header class="header">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <!--                AEQUORIX
+ -->
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="trustscore.html" class="nav-link">Trust Score</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="watch.html" class="nav-link">Watch</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Watch Hero Section -->
+            <section class="watch-hero">
+                <h1 data-aos="zoom-in" data-aos-delay="500">Trust Watch</h1>
+                <p class="fade-in-up" data-aos="zoom-in" data-aos-delay="700">
+                    Real-time monitoring and surveillance of digital trust networks across the globe
+                </p>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section class="watch-dashboard" data-aos="fade-up" data-aos-delay="900">
+                <div class="dashboard-container">
+                    <div class="dashboard-content fade-in-left">
+                        <h2 class="service-title">Live Trust Monitoring</h2>
+                        <p>
+                            Our advanced monitoring system provides real-time surveillance of trust networks, detecting anomalies, verifying
+                            transactions, and ensuring the integrity of digital interactions across all connected platforms.
+                        </p>
+                        <p>
+                            With 24/7 automated monitoring, machine learning algorithms, and blockchain verification, we maintain constant vigilance
+                            over the digital trust ecosystem to protect users and organizations from fraud, manipulation, and trust violations.
+                        </p>
+                    </div>
+                    <div class="dashboard-image fade-in-right">
+                        <div class="image-container hover-lift interactive-image">
+                            <img
+                                src="images/trustscoresystem3.PNG"
+                                alt="Trust Monitoring Dashboard"
+                                class="zoomable"
+                                onClick="alert('Trust Monitoring: Real-time analytics and threat detection for comprehensive security oversight')"
+                            />
+                            <div class="image-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Status Indicators -->
+            <section class="status-indicators">
+                <h2 class="section-title" data-aos="fade-up" data-aos-easing="ease-in-out">System Status</h2>
+                <div class="status-grid" data-aos="fade-up">
+                    <div class="status-card hover-lift counter-animation" data-target="99.9">
+                        <div class="status-indicator status-active pulse-subtle"></div>
+                        <div class="status-number">0</div>
+                        <div class="status-label">Network Uptime</div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="status-card hover-lift counter-animation" data-target="2847">
+                        <div class="status-indicator status-active pulse-subtle"></div>
+                        <div class="status-number">0</div>
+                        <div class="status-label">Active Monitors</div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="status-card hover-lift counter-animation" data-target="156">
+                        <div class="status-indicator status-active pulse-subtle"></div>
+                        <div class="status-number">0</div>
+                        <div class="status-label">Transactions/Hour (K)</div>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="status-card hover-lift counter-animation" data-target="3">
+                        <div class="status-indicator status-warning pulse-subtle"></div>
+                        <div class="status-number">0</div>
+                        <div class="status-label">Alerts Active</div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Monitoring Features -->
+            <section class="monitoring-features">
+                <h2 class="section-title" data-aos="fade-up">Monitoring Capabilities</h2>
+                <div class="monitoring-grid">
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="feature-icon">👁️</div>
+                        <h3>Real-time Surveillance</h3>
+                        <p>
+                            Continuous monitoring of all trust network activities with instant detection of suspicious patterns and anomalous behavior
+                            across the blockchain.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Threat Detection</h3>
+                        <p>
+                            Advanced AI algorithms identify potential security threats, fraud attempts, and trust violations before they can impact
+                            the network integrity.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="feature-icon">📊</div>
+                        <h3>Performance Analytics</h3>
+                        <p>
+                            Comprehensive performance metrics and analytics provide insights into network health, transaction speeds, and system
+                            optimization opportunities.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="feature-icon">🚨</div>
+                        <h3>Automated Alerts</h3>
+                        <p>
+                            Intelligent alert system notifies administrators of critical events, system anomalies, and security incidents in
+                            real-time.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="feature-icon">✅</div>
+                        <h3>Compliance Monitoring</h3>
+                        <p>Automated compliance checking ensures all network activities adhere to regulatory requirements and industry standards.</p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="monitor-card hover-lift fade-in-stagger" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="feature-icon">📈</div>
+                        <h3>Historical Analysis</h3>
+                        <p>
+                            Deep historical data analysis provides trends, patterns, and predictive insights for proactive trust network management.
+                        </p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo pulse-subtle">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    AEQUORIX
+                </div>
+                <p class="footer-text">The Operating System for Honour - Building trust in the digital age</p>
+                <p class="footer-copyright">© 2025 Aequorix. All rights reserved.</p>
+                <!-- Footer Watermark -->
+                <div class="watermark-footer">
+                    <img src="images/logo.png" alt="Aequorix" />
+                    <span class="watermark-text">AEQUORIX - The Operating System for Honour</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript -->
+        <script>
+            // Simple loading screen handler - ensures it disappears after 1 second or on page load
+            document.addEventListener("DOMContentLoaded", function () {
+                const loadingScreen = document.getElementById("loading-screen");
+                let isComplete = false;
+
+                function hideLoadingScreen() {
+                    if (isComplete || !loadingScreen) return;
+                    isComplete = true;
+
+                    loadingScreen.classList.add("fade-out");
+                    setTimeout(() => {
+                        loadingScreen.style.display = "none";
+                        document.body.style.overflow = "auto";
+                    }, 800);
+                }
+
+                // Hide after 1 second
+                setTimeout(hideLoadingScreen, 1000);
+
+                // Also hide when page is fully loaded
+                window.addEventListener("load", () => {
+                    setTimeout(hideLoadingScreen, 500);
+                });
+            });
+        </script>
+        <script src="js/main.js"></script>
+
+        <!-- AOS JS -->
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 800,
+                once: true,
+                mirror: false,
+            });
+        </script>
+    </body>
+</html>

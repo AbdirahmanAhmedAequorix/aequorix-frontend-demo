@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Aequorix - The Operating System for Honour. Blockchain-powered trust enforcement for a more accountable digital world."
+        />
+        <meta name="keywords" content="trust, blockchain, honour, accountability, digital reputation, Aequorix" />
+        <meta name="author" content="Aequorix Team" />
+        <title>Aequorix - The Operating System for Honour</title>
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="images/logo.png" />
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/app-custom-mobi.css" />
+
+        <!-- Consent check script -->
+        <script src="js/consent-check.js" defer></script>
+
+        <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"
+        ></script>
+        
+        <script type="text/javascript" src="js/jquery.slickmobi.js"></script>
+
+        <!-- AOS CDN (Animation on Scroll)-->
+        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+        <script type="text/javascript">
+            //Responsive video conversion & menu
+            var custom_jQuery = jQuery.noConflict();
+            custom_jQuery(document).ready(function ($) {
+                // When the window is resized
+                custom_jQuery(window)
+                    .resize(function () {
+                        // Resize all videos according to their own aspect ratio
+                        // Kick off one resize to fix all videos on page load
+                    })
+                    .resize();
+                custom_jQuery(".nav-menu").slicknav({
+                    allowParentLinks: "true",
+                });
+            });
+        </script>
+    </head>
+
+    <body>
+        <!-- Top-Left Watermark -->
+        <div class="watermark-top-left" role="button" tabindex="0" aria-label="Toggle navigation menu" title="Tap to show/hide menu">
+            <img src="images/logo-square-min.png" alt="Aequorix Logo - Menu Toggle" />
+        </div>
+
+        <!-- Top-Right Watermark -->
+        <div class="watermark-top-right" role="button" tabindex="0" aria-label="Toggle navigation menu" title="Tap to show/hide menu">
+            <img src="images/logo-square-min.png" alt="Aequorix Logo - Menu Toggle" />
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-container">
+                <div class="loading-logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <div class="loading-text">AEQUORIX</div>
+                </div>
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <div class="loading-message">
+                    <span class="typing-text">Initializing Operating System for Honour...</span>
+                </div>
+                <div class="loading-progress">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+            <div class="loading-grid"></div>
+        </div>
+
+        <!-- Header with Navigation -->
+        <header class="header">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    <!--AEQUORIX -->
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="trustscore.html" class="nav-link">Trust Score</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="watch.html" class="nav-link">Watch</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero" data-aos="fade-up" data-aos-delay="500">
+                <div class="hero-container">
+                    <div class="hero-content fade-in-up" id="hero-content-wrapper">
+                        <div class="C"><h1 class="glitch-text">AEQUORIX</h1></div>
+                        <div class="subtitle"><span class="typing-effect">The Operating System for Honour</span></div>
+                        <p class="fade-in-delay-1">
+                            Welcome to the future of digital accountability. Aequorix is a revolutionary blockchain-powered platform that enforces
+                            trust and honour in our digital world. Through advanced cryptographic protocols and decentralized verification systems,
+                            we're building a more transparent and accountable internet.
+                        </p>
+                        <p class="fade-in-delay-2">
+                            Our mission is to create a digital ecosystem where integrity matters, where trust is verifiable, and where honour is
+                            rewarded. Join us in revolutionizing how we interact, transact, and build relationships in the digital age.
+                        </p>
+                        <a href="trustscore.html" class="cta-button pulse-glow" data-aos="zoom-in">Explore Trust Score</a>
+                    </div>
+                    <div class="hero-image fade-in-right">
+                        <div class="image-container interactive-image zoomable">
+                            <img
+                                src="images/SteveSomali.PNG"
+                                alt="Steve Somali - Aequorix Founder"
+                                onClick="window.open('trustscore.html', '_self')"
+                            />
+                            <div class="image-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features">
+                <div class="features-container">
+                    <h2 class="section-title" data-aos="zoom-in">Core Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="feature-icon">🔐</div>
+                            <h3>Trust Verification</h3>
+                            <p>
+                                Advanced blockchain-based trust scoring system that provides real-time verification of digital interactions and
+                                transactions.
+                            </p>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="feature-icon">🛡️</div>
+                            <h3>Decentralized Security</h3>
+                            <p>
+                                Cutting-edge cryptographic protocols ensure your data remains secure while maintaining transparency and
+                                accountability.
+                            </p>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="feature-icon">⭐</div>
+                            <h3>Honour System</h3>
+                            <p>
+                                Revolutionary reputation management that rewards integrity and builds lasting trust relationships in the digital
+                                ecosystem.
+                            </p>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="400">
+                            <div class="feature-icon">🌐</div>
+                            <h3>Global Network</h3>
+                            <p>
+                                Connect with a worldwide community of verified users and organizations committed to digital honour and accountability.
+                            </p>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="500">
+                            <div class="feature-icon">📋</div>
+                            <h3>Smart Contracts</h3>
+                            <p>Automated trust enforcement through intelligent contracts that ensure all parties honor their commitments.</p>
+                            <div class="card-glow"></div>
+                        </div>
+                        <div class="feature-card hover-lift" data-aos="zoom-in" data-aos-delay="600">
+                            <div class="feature-icon">📊</div>
+                            <h3>Real-time Monitoring</h3>
+                            <p>
+                                Continuous monitoring and verification of digital activities to maintain the highest standards of trust and integrity.
+                            </p>
+                            <div class="card-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo pulse-subtle">
+                    <img src="images/logo.png" alt="Aequorix Logo" />
+                    AEQUORIX
+                </div>
+                <p class="footer-text">The Operating System for Honour - Building trust in the digital age</p>
+                <p class="footer-copyright">© 2025 Aequorix. All rights reserved.</p>
+                <!-- Footer Watermark -->
+                <div class="watermark-footer">
+                    <img src="images/logo.png" alt="Aequorix" />
+                    <span class="watermark-text">AEQUORIX - The Operating System for Honour</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript -->
+        <script>
+            // Simple loading screen handler - ensures it disappears after 2 seconds or on page load
+            document.addEventListener("DOMContentLoaded", function () {
+                const loadingScreen = document.getElementById("loading-screen");
+                let isComplete = false;
+
+                function hideLoadingScreen() {
+                    if (isComplete || !loadingScreen) return;
+                    isComplete = true;
+
+                    loadingScreen.classList.add("fade-out");
+                    setTimeout(() => {
+                        loadingScreen.style.display = "none";
+                        document.body.style.overflow = "auto";
+                    }, 800);
+                }
+
+                // Hide after 2 seconds
+                setTimeout(hideLoadingScreen, 2000);
+
+                // Also hide when page is fully loaded
+                window.addEventListener("load", () => {
+                    setTimeout(hideLoadingScreen, 500);
+                });
+            });
+        </script>
+        <script src="js/main.js"></script>
+
+        <!-- AOS JS -->
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 800,
+                once: true,
+                mirror: false,
+            });
+        </script>
+    </body>
+</html>
